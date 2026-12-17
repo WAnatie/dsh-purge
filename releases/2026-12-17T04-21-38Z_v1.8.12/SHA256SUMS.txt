@@ -1,0 +1,2 @@
+42731b6f6eeb32f4d6077a6ae99c0406f6d6a762c5be9e261e831d45697dad42  dsh-purge-community-1.8.12.tgz
+42731b6f6eeb32f4d6077a6ae99c0406f6d6a762c5be9e261e831d45697dad42  dsh-purge-community.tgz

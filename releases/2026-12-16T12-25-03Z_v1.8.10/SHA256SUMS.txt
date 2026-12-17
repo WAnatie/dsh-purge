@@ -1,0 +1,2 @@
+8db2c0c9756ab77294b631ecdbbbdfa0148d300d7468c2ec691ead82ff3a834c  dsh-purge-community-1.8.10.tgz
+8db2c0c9756ab77294b631ecdbbbdfa0148d300d7468c2ec691ead82ff3a834c  dsh-purge-community.tgz

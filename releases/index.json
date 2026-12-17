@@ -1,5 +1,396 @@
 [
   {
+    "tag_name": "v1.8.12",
+    "name": "v1.8.12",
+    "directory": "2026-12-17T04-21-38Z_v1.8.12",
+    "published_at": "2026-12-17T04:21:38Z",
+    "created_at": "2026-12-17T04:21:38Z",
+    "tgz_name": "dsh-purge-community-1.8.12.tgz",
+    "tgz_size_bytes": 2218400,
+    "tgz_size_kb": 2166.4,
+    "sha256": "42731b6f6eeb32f4d6077a6ae99c0406f6d6a762c5be9e261e831d45697dad42",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.12.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.11",
+    "name": "v1.8.11",
+    "directory": "2026-12-16T14-36-50Z_v1.8.11",
+    "published_at": "2026-12-16T14:36:50Z",
+    "created_at": "2026-12-16T14:36:50Z",
+    "tgz_name": "dsh-purge-community-1.8.11.tgz",
+    "tgz_size_bytes": 2196498,
+    "tgz_size_kb": 2145.0,
+    "sha256": "5a6720ec99dec6ceca09c6fa145689fbd94d3b2f0fde1f65d88d2a1b4d1d9b83",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.11.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.10",
+    "name": "v1.8.10",
+    "directory": "2026-12-16T12-25-03Z_v1.8.10",
+    "published_at": "2026-12-16T12:25:03Z",
+    "created_at": "2026-12-16T12:25:03Z",
+    "tgz_name": "dsh-purge-community-1.8.10.tgz",
+    "tgz_size_bytes": 2186127,
+    "tgz_size_kb": 2134.9,
+    "sha256": "8db2c0c9756ab77294b631ecdbbbdfa0148d300d7468c2ec691ead82ff3a834c",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.10.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.9",
+    "name": "v1.8.9",
+    "directory": "2026-12-16T04-15-53Z_v1.8.9",
+    "published_at": "2026-12-16T04:15:53Z",
+    "created_at": "2026-12-16T04:15:53Z",
+    "tgz_name": "dsh-purge-community-1.8.9.tgz",
+    "tgz_size_bytes": 2180582,
+    "tgz_size_kb": 2129.5,
+    "sha256": "840a7c00930c28de244f9a1dd3fad1bb5b1093437928e7856e6eebe11ca309fb",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.9.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.8",
+    "name": "v1.8.8",
+    "directory": "2026-12-16T02-07-55Z_v1.8.8",
+    "published_at": "2026-12-16T02:07:55Z",
+    "created_at": "2026-12-16T02:07:55Z",
+    "tgz_name": "dsh-purge-community-1.8.8.tgz",
+    "tgz_size_bytes": 2176679,
+    "tgz_size_kb": 2125.7,
+    "sha256": "ef1db96d038cd938a9c9f1ff7489d0bcc4cb73c9f4a2d463e216f933ea1c6eca",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.8.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.7",
+    "name": "v1.8.7",
+    "directory": "2026-12-15T16-04-39Z_v1.8.7",
+    "published_at": "2026-12-15T16:04:39Z",
+    "created_at": "2026-12-15T16:04:39Z",
+    "tgz_name": "dsh-purge-community-1.8.7.tgz",
+    "tgz_size_bytes": 2173966,
+    "tgz_size_kb": 2123.0,
+    "sha256": "05278c48031e047fe22f6cee1f117022d89bc7c8384e824a464acc9dd586a9da",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.7.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.6",
+    "name": "v1.8.6",
+    "directory": "2026-12-15T15-30-28Z_v1.8.6",
+    "published_at": "2026-12-15T15:30:28Z",
+    "created_at": "2026-12-15T15:30:28Z",
+    "tgz_name": "dsh-purge-community-1.8.6.tgz",
+    "tgz_size_bytes": 2173448,
+    "tgz_size_kb": 2122.5,
+    "sha256": "dfd004739ebbbcd2b882eda461bc8c4c583bb4378a58f41fcd86f0af27be388d",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.6.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.5",
+    "name": "v1.8.5",
+    "directory": "2026-12-15T15-17-04Z_v1.8.5",
+    "published_at": "2026-12-15T15:17:04Z",
+    "created_at": "2026-12-15T15:17:04Z",
+    "tgz_name": "dsh-purge-community-1.8.5.tgz",
+    "tgz_size_bytes": 2173375,
+    "tgz_size_kb": 2122.4,
+    "sha256": "8d22837e55c04ab4caeccad0e3578685b9fd3ef7e372b7b2fe94e5ac9fca5cf7",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.5.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.4",
+    "name": "v1.8.4",
+    "directory": "2026-12-15T15-02-12Z_v1.8.4",
+    "published_at": "2026-12-15T15:02:12Z",
+    "created_at": "2026-12-15T15:02:12Z",
+    "tgz_name": "dsh-purge-community-1.8.4.tgz",
+    "tgz_size_bytes": 2172203,
+    "tgz_size_kb": 2121.3,
+    "sha256": "5de2f07f9ca4e44a7203aa17f0b419be32b31f29f1c9c0ed7c636e2d2ee5d80d",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.4.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.3",
+    "name": "v1.8.3",
+    "directory": "2026-12-15T13-20-25Z_v1.8.3",
+    "published_at": "2026-12-15T13:20:25Z",
+    "created_at": "2026-12-15T13:20:25Z",
+    "tgz_name": "dsh-purge-community-1.8.3.tgz",
+    "tgz_size_bytes": 2168222,
+    "tgz_size_kb": 2117.4,
+    "sha256": "98cf11e562f25a119785ff61ec36fc42858494dce7c34f5be1f26640866a5e42",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.3.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.2",
+    "name": "v1.8.2",
+    "directory": "2026-12-15T12-24-22Z_v1.8.2",
+    "published_at": "2026-12-15T12:24:22Z",
+    "created_at": "2026-12-15T12:24:22Z",
+    "tgz_name": "dsh-purge-community-1.8.2.tgz",
+    "tgz_size_bytes": 2166752,
+    "tgz_size_kb": 2116.0,
+    "sha256": "c74467e89e6677a9bb36b99e8a91e4287193bdb409639f110c63d568315dc2c3",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.2.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.1",
+    "name": "v1.8.1",
+    "directory": "2026-12-15T08-15-00Z_v1.8.1",
+    "published_at": "2026-12-15T08:15:00Z",
+    "created_at": "2026-12-15T08:15:00Z",
+    "tgz_name": "dsh-purge-community-1.8.1.tgz",
+    "tgz_size_bytes": 2149305,
+    "tgz_size_kb": 2098.9,
+    "sha256": "3f3e3bae54b9a4780489decb5d3bbbc334d1ff319e7a185234faa8690cd775f2",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.1.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.8.0",
+    "name": "v1.8.0",
+    "directory": "2026-12-15T05-51-25Z_v1.8.0",
+    "published_at": "2026-12-15T05:51:25Z",
+    "created_at": "2026-12-15T05:51:25Z",
+    "tgz_name": "dsh-purge-community-1.8.0.tgz",
+    "tgz_size_bytes": 2146774,
+    "tgz_size_kb": 2096.5,
+    "sha256": "aae7fb933273934890502083237b9f1718f928dea48a05db03b6d3d4807b03c9",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.8.0.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.36",
+    "name": "v1.7.36",
+    "directory": "2026-12-15T04-23-41Z_v1.7.36",
+    "published_at": "2026-12-15T04:23:41Z",
+    "created_at": "2026-12-15T04:23:41Z",
+    "tgz_name": "dsh-purge-community-1.7.36.tgz",
+    "tgz_size_bytes": 2143430,
+    "tgz_size_kb": 2093.2,
+    "sha256": "e19b673930ab0eae938ec615466047bcba42e306a037567b9113e515dd87531f",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.36.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.35",
+    "name": "v1.7.35",
+    "directory": "2026-12-15T04-17-59Z_v1.7.35",
+    "published_at": "2026-12-15T04:17:59Z",
+    "created_at": "2026-12-15T04:17:59Z",
+    "tgz_name": "dsh-purge-community-1.7.35.tgz",
+    "tgz_size_bytes": 2142793,
+    "tgz_size_kb": 2092.6,
+    "sha256": "2dcb3e3ff12ca6eccddcd4ac6258b8b169ba64a78d035466d0f6253c8888e3d1",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.35.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.34",
+    "name": "v1.7.34",
+    "directory": "2026-12-15T03-18-20Z_v1.7.34",
+    "published_at": "2026-12-15T03:18:20Z",
+    "created_at": "2026-12-15T03:18:20Z",
+    "tgz_name": "dsh-purge-community-1.7.34.tgz",
+    "tgz_size_bytes": 2141953,
+    "tgz_size_kb": 2091.8,
+    "sha256": "152793cdca29c84a368b481599d369ca33540df10efa6c3742e078bbb19935f8",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.34.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.33",
+    "name": "v1.7.33",
+    "directory": "2026-12-13T00-28-25Z_v1.7.33",
+    "published_at": "2026-12-13T00:28:25Z",
+    "created_at": "2026-12-13T00:28:25Z",
+    "tgz_name": "dsh-purge-community-1.7.33.tgz",
+    "tgz_size_bytes": 2126376,
+    "tgz_size_kb": 2076.5,
+    "sha256": "118191c30086338244a05fb5fa93da0656d1b307d4265c5bd6940bd3480a48cc",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.33.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.32",
+    "name": "v1.7.32",
+    "directory": "2026-12-12T17-46-52Z_v1.7.32",
+    "published_at": "2026-12-12T17:46:52Z",
+    "created_at": "2026-12-12T17:46:52Z",
+    "tgz_name": "dsh-purge-community-1.7.32.tgz",
+    "tgz_size_bytes": 2117409,
+    "tgz_size_kb": 2067.8,
+    "sha256": "2a79f36a890d64a5fae363bf423733c91a6728e89a20638c04d9a724b76a81bf",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.32.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.31",
+    "name": "v1.7.31",
+    "directory": "2026-12-12T14-24-52Z_v1.7.31",
+    "published_at": "2026-12-12T14:24:52Z",
+    "created_at": "2026-12-12T14:24:52Z",
+    "tgz_name": "dsh-purge-community-1.7.31.tgz",
+    "tgz_size_bytes": 2115774,
+    "tgz_size_kb": 2066.2,
+    "sha256": "249ea9ff2080aff42a4f1ef53bd161dfcb986123111df7dd5f32dc8260c02a35",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.31.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.30",
+    "name": "v1.7.30",
+    "directory": "2026-12-12T13-44-16Z_v1.7.30",
+    "published_at": "2026-12-12T13:44:16Z",
+    "created_at": "2026-12-12T13:44:16Z",
+    "tgz_name": "dsh-purge-community-1.7.30.tgz",
+    "tgz_size_bytes": 2108699,
+    "tgz_size_kb": 2059.3,
+    "sha256": "5cbf69339fe6105086ed4ee3950ba47cf6327aad8be5ed8063d71356b20d7174",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.30.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.29",
+    "name": "v1.7.29",
+    "directory": "2026-12-12T13-01-17Z_v1.7.29",
+    "published_at": "2026-12-12T13:01:17Z",
+    "created_at": "2026-12-12T13:01:17Z",
+    "tgz_name": "dsh-purge-community-1.7.29.tgz",
+    "tgz_size_bytes": 2102183,
+    "tgz_size_kb": 2052.9,
+    "sha256": "203fbeedc0e80c7bd12029765a249c8bb73d0dcaf6b150ea18840bd771f831d0",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.29.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.28",
+    "name": "v1.7.28",
+    "directory": "2026-12-12T07-45-36Z_v1.7.28",
+    "published_at": "2026-12-12T07:45:36Z",
+    "created_at": "2026-12-12T07:45:36Z",
+    "tgz_name": "dsh-purge-community-1.7.28.tgz",
+    "tgz_size_bytes": 2096605,
+    "tgz_size_kb": 2047.5,
+    "sha256": "2e715e0cf45960ea9a46d21e4ecfff6520f6e64ee3939f68f3efc9233fcc7fad",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.28.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
+    "tag_name": "v1.7.27",
+    "name": "v1.7.27",
+    "directory": "2026-12-12T06-30-40Z_v1.7.27",
+    "published_at": "2026-12-12T06:30:40Z",
+    "created_at": "2026-12-12T06:30:40Z",
+    "tgz_name": "dsh-purge-community-1.7.27.tgz",
+    "tgz_size_bytes": 2095204,
+    "tgz_size_kb": 2046.1,
+    "sha256": "0a4cedc7203fea35593c2e877c4d8ed9e1cb0c00f66dc3ff12e86e6d6bb99b45",
+    "assets": [
+      "CHANGELOG.md",
+      "SHA256SUMS.txt",
+      "dsh-purge-community-1.7.27.tgz",
+      "dsh-purge-community.tgz"
+    ]
+  },
+  {
     "tag_name": "v1.7.26",
     "name": "v1.7.26",
     "directory": "2026-11-30T14-24-42Z_v1.7.26",

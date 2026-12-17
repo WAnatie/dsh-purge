@@ -1,0 +1,2 @@
+5a6720ec99dec6ceca09c6fa145689fbd94d3b2f0fde1f65d88d2a1b4d1d9b83  dsh-purge-community-1.8.11.tgz
+5a6720ec99dec6ceca09c6fa145689fbd94d3b2f0fde1f65d88d2a1b4d1d9b83  dsh-purge-community.tgz
